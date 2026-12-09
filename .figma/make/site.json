@@ -1,0 +1,10 @@
+{
+  "description": "A creative portfolio showcasing Gisella’s projects, writing, skills, and certificates, helping visitors explore her work and connect with her.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
